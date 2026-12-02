@@ -910,3 +910,25 @@ a.resource-card:hover,a.resource-card:focus-visible{border-top-color:var(--gold-
 .tshirt-list li{margin:0 0 8px}
 .tshirt-card .tl-btn{word-break:break-word}
 .zeffy-qr img{display:block;width:180px;height:180px;margin:6px 0 4px;image-rendering:pixelated}
+.knots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:10px 0 0}
+.knot-card{padding:14px 14px 12px}
+.knot-card h3{text-transform:uppercase;letter-spacing:.03em}
+.knot-card .knot-meta{margin:.2rem 0 .15rem;color:var(--gold-3);font-family:var(--font-head);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.78rem}
+.knot-card p{margin:.25rem 0 .7rem}
+.knot-stage{position:relative;width:100%;aspect-ratio:3/4;border:3px solid var(--gold);border-radius:10px;overflow:hidden;background:#1c2025;box-shadow:0 1px 6px rgba(20,36,63,.08)}
+.knot-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#1c2025}
+.knot-play{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;margin:0;padding:0;border:0;background:transparent;color:#fff;font-family:var(--font-head);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;cursor:pointer}
+.knot-play:hover .knot-play-icon,.knot-play:focus-visible .knot-play-icon{background:var(--gold);border-color:var(--gold-2)}
+.knot-play:hover .knot-play-icon::after,.knot-play:focus-visible .knot-play-icon::after{border-left-color:var(--navy)}
+.knot-play:focus-visible{outline:none}
+.knot-play:focus-visible .knot-play-icon{outline:2px solid var(--gold-2);outline-offset:3px}
+.knot-play-icon{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:3px solid var(--gold);background:var(--navy);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.knot-play-icon::after{content:"";display:block;width:0;height:0;margin-left:3px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--gold)}
+.knot-actions{display:flex;justify-content:center;min-height:2.4em;margin-top:8px}
+.knot-replay{display:inline-block;padding:4px 14px;border-radius:999px;border:2px solid var(--gold);background:var(--navy);color:#fff;font-family:var(--font-head);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.78rem;cursor:pointer}
+.knot-replay:hover,.knot-replay:focus-visible{background:var(--gold);color:var(--navy);outline:none}
+.knot-play[hidden],.knot-replay[hidden]{display:none}
+.knot-credit{margin:1.1rem 0 0;color:#4a5263;font-size:.85rem}
+@media (max-width:419px){
+  .knots-grid{grid-template-columns:1fr}
+}
