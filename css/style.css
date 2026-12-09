@@ -938,3 +938,6 @@ a.resource-card:hover,a.resource-card:focus-visible{border-top-color:var(--gold-
 @media (max-width:419px){
   .knots-grid{grid-template-columns:1fr}
 }
+
+.menu-frame{width:100%;height:80vh;min-height:600px;margin-top:12px;border:3px solid var(--gold);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 6px rgba(20,36,63,.08)}
+.menu-frame iframe{display:block;width:100%;height:100%;border:0}
