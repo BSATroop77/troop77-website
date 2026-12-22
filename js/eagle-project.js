@@ -42,7 +42,7 @@
     }).join("");
   }
 
-  fetch("../data/eagles.json")
+  fetch("../data/eagles.json", { cache: "no-cache" })
     .then((response) => {
       if (!response.ok) throw new Error(String(response.status));
       return response.json();
