@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-21T10:55:34-05:00",
+  "updated": "2026-12-21T19:55:52-05:00",
   "page": {
     "id": "957852030740744",
     "name": "Scouting America Troop 77 NPR",
     "url": "https://www.facebook.com/Troop77NPR"
   },
   "posts": [
+    {
+      "id": "957852030740744_122148423435206093",
+      "message": "Dec 2026 - Shooting sports campout at Sand Hill Scout Reservation.  Shooting 22 Bolt Action Rifles, Playing Games, Kickball, and Cooking some really good meals.  And ending camp with our non-denominational church service.",
+      "created_time": "2026-12-21T16:17:13+0000",
+      "permalink_url": "https://www.facebook.com/122144282841206093/posts/122148423435206093",
+      "full_picture": "img/news/957852030740744_122148423435206093.jpg"
+    },
     {
       "id": "957852030740744_122148030447206093",
       "message": "Dec 2026 - Troop 77 walked in the New Port Richey Holiday Parade tossing over 1000 beads and handing out over 1000 mini flags.  Not a large group this year as we had some scouts off camping, others in the parade with their various School Bands and ROTC and other on Floats, and some working the parade.",
@@ -40,13 +47,6 @@
       "created_time": "2026-11-22T02:28:11+0000",
       "permalink_url": "https://www.facebook.com/122144282841206093/posts/122145460119206093",
       "full_picture": "img/news/957852030740744_122145460119206093.jpg"
-    },
-    {
-      "id": "957852030740744_122144875281206093",
-      "message": "Nov 2026 - Alafia State Park Cycling Campout.   We had 8 scouts (and 3 leaders) complete the 22mile mountain biking ride needed for the cycling merit badge!  The rest of the scouts spent their time on the more difficult trails.  Unfortunately we did have a crash and a scout with a broken arm.   We camped a few miles away at TLC Gypsy Haven Horse Farm.  As always, ended the campout with our multi-denominational chuch service.",
-      "created_time": "2026-11-16T14:21:41+0000",
-      "permalink_url": "https://www.facebook.com/122144282841206093/posts/122144875281206093",
-      "full_picture": "img/news/957852030740744_122144875281206093.jpg"
     }
   ]
 }
