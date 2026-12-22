@@ -7,6 +7,31 @@
   },
   "eagles": [
     {
+      "name": "Cole Robinson",
+      "date": "December 16, 2026",
+      "project": "Benches and a gazebo at Wendell Krinn",
+      "projectPage": {
+        "slug": "cole-robinson",
+        "paragraphs": [
+          "For his Eagle project, Cole Robinson built benches and a gazebo at Wendell Krinn.",
+          "Cole led his team as they laid out and assembled the metal gazebo frame, raised it on the turf outside the school building, and finished the roof. At the same time, crews cut, drilled, and fastened pressure-treated lumber to build sturdy wooden benches with slatted seats and backs and armrests. The finished benches now sit under and around the gazebo, giving students and visitors a shaded place to sit."
+        ],
+        "photos": [
+          "img/eagles/cole-robinson/01.jpg",
+          "img/eagles/cole-robinson/02.jpg",
+          "img/eagles/cole-robinson/03.jpg",
+          "img/eagles/cole-robinson/04.jpg",
+          "img/eagles/cole-robinson/05.jpg",
+          "img/eagles/cole-robinson/06.jpg",
+          "img/eagles/cole-robinson/07.jpg",
+          "img/eagles/cole-robinson/08.jpg",
+          "img/eagles/cole-robinson/09.jpg",
+          "img/eagles/cole-robinson/10.jpg",
+          "img/eagles/cole-robinson/11.jpg"
+        ]
+      }
+    },
+    {
       "name": "Brian Pugliese",
       "date": "October 21, 2026",
       "project": "9 picnic tables and table repairs for Girl Scout Camp Indian Echo",
