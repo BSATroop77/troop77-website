@@ -1,63 +1,9 @@
 {
-  "fetchedAt": "2026-12-31T23:06:06Z",
+  "fetchedAt": "2027-01-01T05:09:55Z",
   "timeZone": "America/New_York",
-  "windowStart": "2026-12-01",
-  "windowEnd": "2027-03-01",
+  "windowStart": "2027-01-01",
+  "windowEnd": "2027-04-01",
   "events": [
-    {
-      "uid": "7042591@advancements.scouting.org",
-      "title": "Troop Meeting",
-      "start": "2026-12-07T18:30:00-05:00",
-      "end": "2026-12-07T20:00:00-05:00",
-      "allDay": false,
-      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
-      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
-    },
-    {
-      "uid": "7006754@advancements.scouting.org",
-      "title": "Downtown NPR Holiday Parade",
-      "start": "2026-12-12T17:00:00-05:00",
-      "end": "2026-12-12T21:00:00-05:00",
-      "allDay": false,
-      "location": "Downtown New Port Richey",
-      "description": "Details TBD"
-    },
-    {
-      "uid": "7042592@advancements.scouting.org",
-      "title": "Troop Meeting",
-      "start": "2026-12-14T18:30:00-05:00",
-      "end": "2026-12-14T20:00:00-05:00",
-      "allDay": false,
-      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
-      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
-    },
-    {
-      "uid": "7041056@advancements.scouting.org",
-      "title": "Camping - Sand Hill (Rifle MB)",
-      "start": "2026-12-18T18:00:00-05:00",
-      "end": "2026-12-20T11:00:00-05:00",
-      "allDay": false,
-      "location": "Sand Hill Scout Reservation 11210 Cortez Blvd, Brooksville, FL 34613",
-      "description": "Rifle"
-    },
-    {
-      "uid": "7042593@advancements.scouting.org",
-      "title": "Holiday Party!",
-      "start": "2026-12-21T18:00:00-05:00",
-      "end": "2026-12-21T19:30:00-05:00",
-      "allDay": false,
-      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
-      "description": "Holiday Party!"
-    },
-    {
-      "uid": "7042594@advancements.scouting.org",
-      "title": "No Scouts!",
-      "start": "2026-12-28T18:30:00-05:00",
-      "end": "2026-12-28T20:00:00-05:00",
-      "allDay": false,
-      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
-      "description": "No school, No Scouts!"
-    },
     {
       "uid": "7042595@advancements.scouting.org",
       "title": "Troop Meeting",
@@ -183,6 +129,69 @@
       "allDay": false,
       "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
       "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
+    },
+    {
+      "uid": "7042603@advancements.scouting.org",
+      "title": "Troop Meeting",
+      "start": "2027-03-01T18:30:00-05:00",
+      "end": "2027-03-01T20:00:00-05:00",
+      "allDay": false,
+      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
+      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
+    },
+    {
+      "uid": "7042604@advancements.scouting.org",
+      "title": "Troop Meeting",
+      "start": "2027-03-08T18:30:00-05:00",
+      "end": "2027-03-08T20:00:00-05:00",
+      "allDay": false,
+      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
+      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
+    },
+    {
+      "uid": "7006896@advancements.scouting.org",
+      "title": "Pack Family Camp - Crossover",
+      "start": "2027-03-12T18:00:00-05:00",
+      "end": "2027-03-14T11:00:00-04:00",
+      "allDay": false,
+      "location": "Camp Soule, Soule Rd, Clearwater FL",
+      "description": "Pack family campout - Crossover ceremony and rockets"
+    },
+    {
+      "uid": "7042605@advancements.scouting.org",
+      "title": "Troop Meeting",
+      "start": "2027-03-15T18:30:00-04:00",
+      "end": "2027-03-15T20:00:00-04:00",
+      "allDay": false,
+      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
+      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
+    },
+    {
+      "uid": "7041070@advancements.scouting.org",
+      "title": "Camping - Upper Tampa Bay (Horsemanship MB)",
+      "start": "2027-03-19T18:00:00-04:00",
+      "end": "2027-03-21T11:00:00-04:00",
+      "allDay": false,
+      "location": "Upper Tampa Bay Park 8001 Double Branch Rd, Tampa, FL 33635",
+      "description": "Horsemanship"
+    },
+    {
+      "uid": "7042606@advancements.scouting.org",
+      "title": "No Scouts!",
+      "start": "2027-03-22T18:30:00-04:00",
+      "end": "2027-03-22T20:00:00-04:00",
+      "allDay": false,
+      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
+      "description": "No school, No Scouts!"
+    },
+    {
+      "uid": "7042607@advancements.scouting.org",
+      "title": "No Scouts!",
+      "start": "2027-03-29T18:30:00-04:00",
+      "end": "2027-03-29T20:00:00-04:00",
+      "allDay": false,
+      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
+      "description": "No school, No Scouts!"
     }
   ]
 }
