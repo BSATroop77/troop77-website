@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2027-01-01T14:26:33Z",
+  "fetchedAt": "2027-01-01T23:12:53Z",
   "timeZone": "America/New_York",
   "windowStart": "2027-01-01",
   "windowEnd": "2027-04-01",
   "events": [
     {
       "uid": "7042595@advancements.scouting.org",
-      "title": "Troop Meeting",
+      "title": "Troop Meeting OFFSITE",
       "start": "2027-01-04T18:30:00-05:00",
       "end": "2027-01-04T20:00:00-05:00",
       "allDay": false,
-      "location": "Trinity Presbyterian Church of Seven Springs 4651 LIttle Rd New Port Richey FL 34655",
-      "description": "Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
+      "location": "Train Club, 11441 Osceola Dr, New Port Richey FL 34655",
+      "description": "Offsite Troop Meeting. Wear your Field uniform (Class A) with your Activity shirt (Class B) under it, and bring your handbook and water bottle, unless the weekly agenda says otherwise!"
     },
     {
       "uid": "7042641@advancements.scouting.org",
